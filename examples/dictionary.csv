@@ -1,0 +1,2 @@
+field,description,source,formula,kind,evidence_ref
+f_01,提供的业务取值，需核对实际可用时间,业务系统,source_value,raw,dictionary:R12

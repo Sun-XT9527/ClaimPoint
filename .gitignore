@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+runtime/
+dist/
+originals/
+archive/
+outputs/*
+!outputs/verification/
+!outputs/verification/**

@@ -1,0 +1,8 @@
+{
+  "test_count": 35,
+  "passed": true,
+  "release_extracted_tests_passed": true,
+  "javascript_syntax_checked": true,
+  "live_model_tested": false,
+  "public_deployed": false
+}

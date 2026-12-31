@@ -1,0 +1,11 @@
+*
+!Dockerfile
+!requirements.txt
+!requirements-lock.txt
+!run.py
+!claimpoint/
+!claimpoint/**
+!examples/
+!examples/**
+**/__pycache__
+**/*.pyc

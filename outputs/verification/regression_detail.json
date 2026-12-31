@@ -1,0 +1,2322 @@
+[
+  {
+    "case": "post_stage",
+    "naming": "named",
+    "evidence": false,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "51082015c86355e55594623f16936986713329ffb3ca71819b966a8e0cf23fde"
+  },
+  {
+    "case": "post_stage",
+    "naming": "named",
+    "evidence": true,
+    "expected": {
+      "candidate_value": "polluted"
+    },
+    "predicted": {
+      "candidate_value": "polluted"
+    },
+    "input_sha256": "dba66a30117d052f480b5a3714e628c1c86e568c584acbcb6a64dcd1c281f1da"
+  },
+  {
+    "case": "post_stage",
+    "naming": "chinese",
+    "evidence": false,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "0eb449a65aeebf415250f24385510e7d3519f524396359665b04f168c79f270c"
+  },
+  {
+    "case": "post_stage",
+    "naming": "chinese",
+    "evidence": true,
+    "expected": {
+      "核损参考值": "polluted"
+    },
+    "predicted": {
+      "核损参考值": "polluted"
+    },
+    "input_sha256": "db991bec953730d5cc250f599c33ff0bc09a7f3d117a8bb4375993857e51671e"
+  },
+  {
+    "case": "post_stage",
+    "naming": "abbreviation",
+    "evidence": false,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "d0d1cc2d2c7ba9cddc1c03f4765d46a9a698975ccd1820fc5cb6b35a62d7e354"
+  },
+  {
+    "case": "post_stage",
+    "naming": "abbreviation",
+    "evidence": true,
+    "expected": {
+      "hsje": "polluted"
+    },
+    "predicted": {
+      "hsje": "polluted"
+    },
+    "input_sha256": "891d32a0bbd676d4ce6e623b9d602bb406a66bc0ddd6723f9ad11da4092525d4"
+  },
+  {
+    "case": "post_stage",
+    "naming": "anonymous",
+    "evidence": false,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "90195f8d82929be648605383444a63a662f73134073dd81d11caa0c2b4cce5be"
+  },
+  {
+    "case": "post_stage",
+    "naming": "anonymous",
+    "evidence": true,
+    "expected": {
+      "f_01": "polluted"
+    },
+    "predicted": {
+      "f_01": "polluted"
+    },
+    "input_sha256": "b3d387faa591272ff4f4d884633e35b53fbb15fe4b66c1b8eee92aa93cc0b08f"
+  },
+  {
+    "case": "backfill",
+    "naming": "named",
+    "evidence": false,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "51082015c86355e55594623f16936986713329ffb3ca71819b966a8e0cf23fde"
+  },
+  {
+    "case": "backfill",
+    "naming": "named",
+    "evidence": true,
+    "expected": {
+      "candidate_value": "polluted"
+    },
+    "predicted": {
+      "candidate_value": "polluted"
+    },
+    "input_sha256": "d8a0f3d0822e0069e754a00a36afa7604ef93a124829834dfb1623444c3ad1ad"
+  },
+  {
+    "case": "backfill",
+    "naming": "chinese",
+    "evidence": false,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "0eb449a65aeebf415250f24385510e7d3519f524396359665b04f168c79f270c"
+  },
+  {
+    "case": "backfill",
+    "naming": "chinese",
+    "evidence": true,
+    "expected": {
+      "核损参考值": "polluted"
+    },
+    "predicted": {
+      "核损参考值": "polluted"
+    },
+    "input_sha256": "1a49620865a2defce1a3e692c59b1f17af0d6029432db16c536c9278c507f0d7"
+  },
+  {
+    "case": "backfill",
+    "naming": "abbreviation",
+    "evidence": false,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "d0d1cc2d2c7ba9cddc1c03f4765d46a9a698975ccd1820fc5cb6b35a62d7e354"
+  },
+  {
+    "case": "backfill",
+    "naming": "abbreviation",
+    "evidence": true,
+    "expected": {
+      "hsje": "polluted"
+    },
+    "predicted": {
+      "hsje": "polluted"
+    },
+    "input_sha256": "9c9462c77dd52391e086b75001bcdf23d4077c5651debfe93a5e521ad1dac32f"
+  },
+  {
+    "case": "backfill",
+    "naming": "anonymous",
+    "evidence": false,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "90195f8d82929be648605383444a63a662f73134073dd81d11caa0c2b4cce5be"
+  },
+  {
+    "case": "backfill",
+    "naming": "anonymous",
+    "evidence": true,
+    "expected": {
+      "f_01": "polluted"
+    },
+    "predicted": {
+      "f_01": "polluted"
+    },
+    "input_sha256": "f8e3ea2452c521878f26b6b0f87c87a3528045f0c74297e67aae3a58eb3d4d36"
+  },
+  {
+    "case": "future_window",
+    "naming": "named",
+    "evidence": false,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "51082015c86355e55594623f16936986713329ffb3ca71819b966a8e0cf23fde"
+  },
+  {
+    "case": "future_window",
+    "naming": "named",
+    "evidence": true,
+    "expected": {
+      "candidate_value": "polluted"
+    },
+    "predicted": {
+      "candidate_value": "polluted"
+    },
+    "input_sha256": "d1ad427e1334134e7a1ddf55ad9445575ec177e301431238146b4d41b1d69745"
+  },
+  {
+    "case": "future_window",
+    "naming": "chinese",
+    "evidence": false,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "0eb449a65aeebf415250f24385510e7d3519f524396359665b04f168c79f270c"
+  },
+  {
+    "case": "future_window",
+    "naming": "chinese",
+    "evidence": true,
+    "expected": {
+      "核损参考值": "polluted"
+    },
+    "predicted": {
+      "核损参考值": "polluted"
+    },
+    "input_sha256": "9b76ad5dac3c36747ebed59368270a1085f52e31c18489df8f0b830d1d2272b4"
+  },
+  {
+    "case": "future_window",
+    "naming": "abbreviation",
+    "evidence": false,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "d0d1cc2d2c7ba9cddc1c03f4765d46a9a698975ccd1820fc5cb6b35a62d7e354"
+  },
+  {
+    "case": "future_window",
+    "naming": "abbreviation",
+    "evidence": true,
+    "expected": {
+      "hsje": "polluted"
+    },
+    "predicted": {
+      "hsje": "polluted"
+    },
+    "input_sha256": "ed87e3ef48db3b7ed31239e4f9b1ac2ec1e14261352a43f30c8f737384eaf6a7"
+  },
+  {
+    "case": "future_window",
+    "naming": "anonymous",
+    "evidence": false,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "90195f8d82929be648605383444a63a662f73134073dd81d11caa0c2b4cce5be"
+  },
+  {
+    "case": "future_window",
+    "naming": "anonymous",
+    "evidence": true,
+    "expected": {
+      "f_01": "polluted"
+    },
+    "predicted": {
+      "f_01": "polluted"
+    },
+    "input_sha256": "16667eb2c57a629991e691e2c5fda59fe87be7019b42507a5c127ac8a3114c18"
+  },
+  {
+    "case": "late_label",
+    "naming": "named",
+    "evidence": false,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "51082015c86355e55594623f16936986713329ffb3ca71819b966a8e0cf23fde"
+  },
+  {
+    "case": "late_label",
+    "naming": "named",
+    "evidence": true,
+    "expected": {
+      "candidate_value": "polluted"
+    },
+    "predicted": {
+      "candidate_value": "polluted"
+    },
+    "input_sha256": "6c5c8ba6dcdba9bf6b36118a7afe04606e03b9f59d0fc4e5ae6b2b949ea25703"
+  },
+  {
+    "case": "late_label",
+    "naming": "chinese",
+    "evidence": false,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "0eb449a65aeebf415250f24385510e7d3519f524396359665b04f168c79f270c"
+  },
+  {
+    "case": "late_label",
+    "naming": "chinese",
+    "evidence": true,
+    "expected": {
+      "核损参考值": "polluted"
+    },
+    "predicted": {
+      "核损参考值": "polluted"
+    },
+    "input_sha256": "348136ffbf47913c49b287dcc76418e6fa452244b82b67da1a3e0821c1b28bda"
+  },
+  {
+    "case": "late_label",
+    "naming": "abbreviation",
+    "evidence": false,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "d0d1cc2d2c7ba9cddc1c03f4765d46a9a698975ccd1820fc5cb6b35a62d7e354"
+  },
+  {
+    "case": "late_label",
+    "naming": "abbreviation",
+    "evidence": true,
+    "expected": {
+      "hsje": "polluted"
+    },
+    "predicted": {
+      "hsje": "polluted"
+    },
+    "input_sha256": "5411616b0654b1908e96580c5c127be5ed5283497dede6fbd6be73cd41024b38"
+  },
+  {
+    "case": "late_label",
+    "naming": "anonymous",
+    "evidence": false,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "90195f8d82929be648605383444a63a662f73134073dd81d11caa0c2b4cce5be"
+  },
+  {
+    "case": "late_label",
+    "naming": "anonymous",
+    "evidence": true,
+    "expected": {
+      "f_01": "polluted"
+    },
+    "predicted": {
+      "f_01": "polluted"
+    },
+    "input_sha256": "092f59d55e5086bb3573a0157e5851fdab85c7588e45884a56102429510eb3e4"
+  },
+  {
+    "case": "settlement",
+    "naming": "named",
+    "evidence": false,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "51082015c86355e55594623f16936986713329ffb3ca71819b966a8e0cf23fde"
+  },
+  {
+    "case": "settlement",
+    "naming": "named",
+    "evidence": true,
+    "expected": {
+      "candidate_value": "polluted"
+    },
+    "predicted": {
+      "candidate_value": "polluted"
+    },
+    "input_sha256": "802ca2e65ee79a0d7727fde7a94dae25f7e550f0c6664d9111bed3a1a0d142dd"
+  },
+  {
+    "case": "settlement",
+    "naming": "chinese",
+    "evidence": false,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "0eb449a65aeebf415250f24385510e7d3519f524396359665b04f168c79f270c"
+  },
+  {
+    "case": "settlement",
+    "naming": "chinese",
+    "evidence": true,
+    "expected": {
+      "核损参考值": "polluted"
+    },
+    "predicted": {
+      "核损参考值": "polluted"
+    },
+    "input_sha256": "9f336e9d6fd81b0551427fa1e45450ead946b9438785170cc0579e9c081b9359"
+  },
+  {
+    "case": "settlement",
+    "naming": "abbreviation",
+    "evidence": false,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "d0d1cc2d2c7ba9cddc1c03f4765d46a9a698975ccd1820fc5cb6b35a62d7e354"
+  },
+  {
+    "case": "settlement",
+    "naming": "abbreviation",
+    "evidence": true,
+    "expected": {
+      "hsje": "polluted"
+    },
+    "predicted": {
+      "hsje": "polluted"
+    },
+    "input_sha256": "d9056e4b380549ebe64a8e4400287b486354e5630a4eff4b6c9dab4b2230007d"
+  },
+  {
+    "case": "settlement",
+    "naming": "anonymous",
+    "evidence": false,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "90195f8d82929be648605383444a63a662f73134073dd81d11caa0c2b4cce5be"
+  },
+  {
+    "case": "settlement",
+    "naming": "anonymous",
+    "evidence": true,
+    "expected": {
+      "f_01": "polluted"
+    },
+    "predicted": {
+      "f_01": "polluted"
+    },
+    "input_sha256": "184c7a6f18c8499dfccb264a4d4b0cc9304e5c9e1fb0aebb92b20635ea4c5d29"
+  },
+  {
+    "case": "partial_late",
+    "naming": "named",
+    "evidence": false,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "51082015c86355e55594623f16936986713329ffb3ca71819b966a8e0cf23fde"
+  },
+  {
+    "case": "partial_late",
+    "naming": "named",
+    "evidence": true,
+    "expected": {
+      "candidate_value": "polluted"
+    },
+    "predicted": {
+      "candidate_value": "polluted"
+    },
+    "input_sha256": "4cffe68dc763449581b0e55f8cc42e67a5624cf441763795f40b78103cf534bc"
+  },
+  {
+    "case": "partial_late",
+    "naming": "chinese",
+    "evidence": false,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "0eb449a65aeebf415250f24385510e7d3519f524396359665b04f168c79f270c"
+  },
+  {
+    "case": "partial_late",
+    "naming": "chinese",
+    "evidence": true,
+    "expected": {
+      "核损参考值": "polluted"
+    },
+    "predicted": {
+      "核损参考值": "polluted"
+    },
+    "input_sha256": "ac6d82d138689bef0d365673712ab4e2b082db0e953a43c598f47612b9f43c66"
+  },
+  {
+    "case": "partial_late",
+    "naming": "abbreviation",
+    "evidence": false,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "d0d1cc2d2c7ba9cddc1c03f4765d46a9a698975ccd1820fc5cb6b35a62d7e354"
+  },
+  {
+    "case": "partial_late",
+    "naming": "abbreviation",
+    "evidence": true,
+    "expected": {
+      "hsje": "polluted"
+    },
+    "predicted": {
+      "hsje": "polluted"
+    },
+    "input_sha256": "6f52e22dca231f12abaae2beb1810b834bc3c39d0f4f9340dabfe81dd7a19380"
+  },
+  {
+    "case": "partial_late",
+    "naming": "anonymous",
+    "evidence": false,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "90195f8d82929be648605383444a63a662f73134073dd81d11caa0c2b4cce5be"
+  },
+  {
+    "case": "partial_late",
+    "naming": "anonymous",
+    "evidence": true,
+    "expected": {
+      "f_01": "polluted"
+    },
+    "predicted": {
+      "f_01": "polluted"
+    },
+    "input_sha256": "17a5a7da3d7e0b6204b497d4b649935d82fb10980f0e9a087be9a0ac370c6cb8"
+  },
+  {
+    "case": "batch_delay",
+    "naming": "named",
+    "evidence": false,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "51082015c86355e55594623f16936986713329ffb3ca71819b966a8e0cf23fde"
+  },
+  {
+    "case": "batch_delay",
+    "naming": "named",
+    "evidence": true,
+    "expected": {
+      "candidate_value": "polluted"
+    },
+    "predicted": {
+      "candidate_value": "polluted"
+    },
+    "input_sha256": "707d8f3b4cd142686448501533ea6c3f9fc9dd8ea9fd7d47b7a2c54f05eb527e"
+  },
+  {
+    "case": "batch_delay",
+    "naming": "chinese",
+    "evidence": false,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "0eb449a65aeebf415250f24385510e7d3519f524396359665b04f168c79f270c"
+  },
+  {
+    "case": "batch_delay",
+    "naming": "chinese",
+    "evidence": true,
+    "expected": {
+      "核损参考值": "polluted"
+    },
+    "predicted": {
+      "核损参考值": "polluted"
+    },
+    "input_sha256": "6206cb6cfe282442698640cd7f4b8580ff091abeb6d7b6bed9f6dc8a90d4fae9"
+  },
+  {
+    "case": "batch_delay",
+    "naming": "abbreviation",
+    "evidence": false,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "d0d1cc2d2c7ba9cddc1c03f4765d46a9a698975ccd1820fc5cb6b35a62d7e354"
+  },
+  {
+    "case": "batch_delay",
+    "naming": "abbreviation",
+    "evidence": true,
+    "expected": {
+      "hsje": "polluted"
+    },
+    "predicted": {
+      "hsje": "polluted"
+    },
+    "input_sha256": "87279fb6c0461cabbce7ef12e06b7a87ce0b006126a2ea6c2e39799f71660343"
+  },
+  {
+    "case": "batch_delay",
+    "naming": "anonymous",
+    "evidence": false,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "90195f8d82929be648605383444a63a662f73134073dd81d11caa0c2b4cce5be"
+  },
+  {
+    "case": "batch_delay",
+    "naming": "anonymous",
+    "evidence": true,
+    "expected": {
+      "f_01": "polluted"
+    },
+    "predicted": {
+      "f_01": "polluted"
+    },
+    "input_sha256": "8cbf730acc74d5df5fac4d99de0cb4e8d1c5be575d6955e5276b09580975de6a"
+  },
+  {
+    "case": "overwritten",
+    "naming": "named",
+    "evidence": false,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "51082015c86355e55594623f16936986713329ffb3ca71819b966a8e0cf23fde"
+  },
+  {
+    "case": "overwritten",
+    "naming": "named",
+    "evidence": true,
+    "expected": {
+      "candidate_value": "polluted"
+    },
+    "predicted": {
+      "candidate_value": "polluted"
+    },
+    "input_sha256": "54fa3d4615f0fd746711a107d76f3fe62404ed1a870f956c96433f7341413d91"
+  },
+  {
+    "case": "overwritten",
+    "naming": "chinese",
+    "evidence": false,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "0eb449a65aeebf415250f24385510e7d3519f524396359665b04f168c79f270c"
+  },
+  {
+    "case": "overwritten",
+    "naming": "chinese",
+    "evidence": true,
+    "expected": {
+      "核损参考值": "polluted"
+    },
+    "predicted": {
+      "核损参考值": "polluted"
+    },
+    "input_sha256": "1303f0539a839da8722739950f14a2256913cb522bd2e2ab823afd822919e1ce"
+  },
+  {
+    "case": "overwritten",
+    "naming": "abbreviation",
+    "evidence": false,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "d0d1cc2d2c7ba9cddc1c03f4765d46a9a698975ccd1820fc5cb6b35a62d7e354"
+  },
+  {
+    "case": "overwritten",
+    "naming": "abbreviation",
+    "evidence": true,
+    "expected": {
+      "hsje": "polluted"
+    },
+    "predicted": {
+      "hsje": "polluted"
+    },
+    "input_sha256": "a2d02fa1f220e7b096846d0bfc1e17db206f621e3e57649d66e7f8f8474e252c"
+  },
+  {
+    "case": "overwritten",
+    "naming": "anonymous",
+    "evidence": false,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "90195f8d82929be648605383444a63a662f73134073dd81d11caa0c2b4cce5be"
+  },
+  {
+    "case": "overwritten",
+    "naming": "anonymous",
+    "evidence": true,
+    "expected": {
+      "f_01": "polluted"
+    },
+    "predicted": {
+      "f_01": "polluted"
+    },
+    "input_sha256": "f9ccb181de1fc2b37b8de5cc77046ebe1774aa98d17127fedd8730de3eaad14a"
+  },
+  {
+    "case": "prior_plus_one",
+    "naming": "named",
+    "evidence": false,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "6ca57e3063ec63003d7eff794ed0bde02b0d4d98a3e410624f4e0a353eca89b7"
+  },
+  {
+    "case": "prior_plus_one",
+    "naming": "named",
+    "evidence": true,
+    "expected": {
+      "candidate_value": "legal"
+    },
+    "predicted": {
+      "candidate_value": "legal"
+    },
+    "input_sha256": "987ba79278f7dc12ddb18ed571e131962f62ed2a3c37cd7468ebf9e875c516ec"
+  },
+  {
+    "case": "prior_plus_one",
+    "naming": "chinese",
+    "evidence": false,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "5a3ae71b6dd7b8d2d15d5491120180bc7828f9d6c101e40ed08684a979d60125"
+  },
+  {
+    "case": "prior_plus_one",
+    "naming": "chinese",
+    "evidence": true,
+    "expected": {
+      "核损参考值": "legal"
+    },
+    "predicted": {
+      "核损参考值": "legal"
+    },
+    "input_sha256": "001db4ae3af57b64540c296f329bc97278071a0d3c045030e38eb3829a1acbd0"
+  },
+  {
+    "case": "prior_plus_one",
+    "naming": "abbreviation",
+    "evidence": false,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "d9d76eb16847d993e116b1070f29b21896cea9d675d99c7d9aca01b2c874a7b3"
+  },
+  {
+    "case": "prior_plus_one",
+    "naming": "abbreviation",
+    "evidence": true,
+    "expected": {
+      "hsje": "legal"
+    },
+    "predicted": {
+      "hsje": "legal"
+    },
+    "input_sha256": "a856355beab0209b50a210aaf7377c339b1b70e56ca68babd8b2f1914783228d"
+  },
+  {
+    "case": "prior_plus_one",
+    "naming": "anonymous",
+    "evidence": false,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "344033f9d070680da1955e46d35a8fbb71dc60c10402253c286b9b75f32dcce2"
+  },
+  {
+    "case": "prior_plus_one",
+    "naming": "anonymous",
+    "evidence": true,
+    "expected": {
+      "f_01": "legal"
+    },
+    "predicted": {
+      "f_01": "legal"
+    },
+    "input_sha256": "149a6a687197e762c402d7671f30eeba1f068fae22dff3d61cfea41a01d61ed7"
+  },
+  {
+    "case": "constant",
+    "naming": "named",
+    "evidence": false,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "a4dc87b64f05cccf4fe0f1e5937f6ac4f6047421f357066b6402aa5b19d52a6a"
+  },
+  {
+    "case": "constant",
+    "naming": "named",
+    "evidence": true,
+    "expected": {
+      "candidate_value": "legal"
+    },
+    "predicted": {
+      "candidate_value": "legal"
+    },
+    "input_sha256": "2284db46a2631e818a944b1eca5242af1d7e9b25f39fe2b7cf5a15804f53f1c8"
+  },
+  {
+    "case": "constant",
+    "naming": "chinese",
+    "evidence": false,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "d26fc94057c5c57a9bbabbebc2e7360d4159470a0c99979dcd142a88ce883382"
+  },
+  {
+    "case": "constant",
+    "naming": "chinese",
+    "evidence": true,
+    "expected": {
+      "核损参考值": "legal"
+    },
+    "predicted": {
+      "核损参考值": "legal"
+    },
+    "input_sha256": "9bc3c08fb3a68342126744ccebab169a86790e40939c9b639eaaf6b4113b8bfe"
+  },
+  {
+    "case": "constant",
+    "naming": "abbreviation",
+    "evidence": false,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "30a9d0f1bd2098c24e8bf1bf718a6acb2d9338eeca104bfdeeb0ae02f34e8c35"
+  },
+  {
+    "case": "constant",
+    "naming": "abbreviation",
+    "evidence": true,
+    "expected": {
+      "hsje": "legal"
+    },
+    "predicted": {
+      "hsje": "legal"
+    },
+    "input_sha256": "77e39d056324fd53c198dbb7612402943b2c899c063076fd2bbcba3da3baaab7"
+  },
+  {
+    "case": "constant",
+    "naming": "anonymous",
+    "evidence": false,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "e5c24f99d40ce02ffcfa24d3c4e6aa2be1fde3d3ce4fc31f97df9184fb4a5891"
+  },
+  {
+    "case": "constant",
+    "naming": "anonymous",
+    "evidence": true,
+    "expected": {
+      "f_01": "legal"
+    },
+    "predicted": {
+      "f_01": "legal"
+    },
+    "input_sha256": "bd98724be81527aea3e4969008447211df681ae495cbcc727c26eafeddcaf9b4"
+  },
+  {
+    "case": "collinear",
+    "naming": "named",
+    "evidence": false,
+    "expected": {
+      "candidate_value": "review",
+      "vehicle_price": "review"
+    },
+    "predicted": {
+      "candidate_value": "review",
+      "vehicle_price": "review"
+    },
+    "input_sha256": "13282dbbbba2553b280264592a7daff9d6847a1bfe64629bc0044e8096d0efe2"
+  },
+  {
+    "case": "collinear",
+    "naming": "named",
+    "evidence": true,
+    "expected": {
+      "candidate_value": "legal",
+      "vehicle_price": "legal"
+    },
+    "predicted": {
+      "candidate_value": "legal",
+      "vehicle_price": "legal"
+    },
+    "input_sha256": "0cee79307a13aa7c805583fb52c74f2069fc405f36756cc9b478c9c5b94470a2"
+  },
+  {
+    "case": "collinear",
+    "naming": "chinese",
+    "evidence": false,
+    "expected": {
+      "核损参考值": "review",
+      "vehicle_price": "review"
+    },
+    "predicted": {
+      "核损参考值": "review",
+      "vehicle_price": "review"
+    },
+    "input_sha256": "e5bf11efb62a3bc5be019a7f5ef18bf25b9140352a2982b683efa7474e228320"
+  },
+  {
+    "case": "collinear",
+    "naming": "chinese",
+    "evidence": true,
+    "expected": {
+      "核损参考值": "legal",
+      "vehicle_price": "legal"
+    },
+    "predicted": {
+      "核损参考值": "legal",
+      "vehicle_price": "legal"
+    },
+    "input_sha256": "263cb5f9c624248c2adc4d76b5a62c577a5d79b5280bf44e284cb50ae6f101eb"
+  },
+  {
+    "case": "collinear",
+    "naming": "abbreviation",
+    "evidence": false,
+    "expected": {
+      "hsje": "review",
+      "vehicle_price": "review"
+    },
+    "predicted": {
+      "hsje": "review",
+      "vehicle_price": "review"
+    },
+    "input_sha256": "0ce55c9cf689fc9f66baafefac6c4522f04e55f18a17ae7b6775309c955aa218"
+  },
+  {
+    "case": "collinear",
+    "naming": "abbreviation",
+    "evidence": true,
+    "expected": {
+      "hsje": "legal",
+      "vehicle_price": "legal"
+    },
+    "predicted": {
+      "hsje": "legal",
+      "vehicle_price": "legal"
+    },
+    "input_sha256": "8a00d44e4f7cd5bef7df67a1d2bd63eec8cadaddb33a6a0395fe78eeef58ecc1"
+  },
+  {
+    "case": "collinear",
+    "naming": "anonymous",
+    "evidence": false,
+    "expected": {
+      "f_01": "review",
+      "vehicle_price": "review"
+    },
+    "predicted": {
+      "f_01": "review",
+      "vehicle_price": "review"
+    },
+    "input_sha256": "5bad6a4b6b28b9ff22c88449ecf41e2aba107ce2d471c5880f95d520f4a3fe41"
+  },
+  {
+    "case": "collinear",
+    "naming": "anonymous",
+    "evidence": true,
+    "expected": {
+      "f_01": "legal",
+      "vehicle_price": "legal"
+    },
+    "predicted": {
+      "f_01": "legal",
+      "vehicle_price": "legal"
+    },
+    "input_sha256": "4ba4a960a5c80391c404b5caf27cce495276d2f58317c3ae828c480f945aaf1c"
+  },
+  {
+    "case": "static",
+    "naming": "named",
+    "evidence": false,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "51082015c86355e55594623f16936986713329ffb3ca71819b966a8e0cf23fde"
+  },
+  {
+    "case": "static",
+    "naming": "named",
+    "evidence": true,
+    "expected": {
+      "candidate_value": "legal"
+    },
+    "predicted": {
+      "candidate_value": "legal"
+    },
+    "input_sha256": "7f66f297fb2270ccb3bbea7be006c5396c8e1cd3356e4a69294302a032c57b28"
+  },
+  {
+    "case": "static",
+    "naming": "chinese",
+    "evidence": false,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "0eb449a65aeebf415250f24385510e7d3519f524396359665b04f168c79f270c"
+  },
+  {
+    "case": "static",
+    "naming": "chinese",
+    "evidence": true,
+    "expected": {
+      "核损参考值": "legal"
+    },
+    "predicted": {
+      "核损参考值": "legal"
+    },
+    "input_sha256": "0b744f2c7dcfe58752bce94627e95c8ee491129eb6b0d47a05984f2e36aa1669"
+  },
+  {
+    "case": "static",
+    "naming": "abbreviation",
+    "evidence": false,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "d0d1cc2d2c7ba9cddc1c03f4765d46a9a698975ccd1820fc5cb6b35a62d7e354"
+  },
+  {
+    "case": "static",
+    "naming": "abbreviation",
+    "evidence": true,
+    "expected": {
+      "hsje": "legal"
+    },
+    "predicted": {
+      "hsje": "legal"
+    },
+    "input_sha256": "dddcc67be0c61883941dc25b4acbd80ec5673348f778f6997f766fe85099933c"
+  },
+  {
+    "case": "static",
+    "naming": "anonymous",
+    "evidence": false,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "90195f8d82929be648605383444a63a662f73134073dd81d11caa0c2b4cce5be"
+  },
+  {
+    "case": "static",
+    "naming": "anonymous",
+    "evidence": true,
+    "expected": {
+      "f_01": "legal"
+    },
+    "predicted": {
+      "f_01": "legal"
+    },
+    "input_sha256": "58c407fd5542de067bd873e506ff290b14ba9cd73fc1cd65b5cd26f88b503e18"
+  },
+  {
+    "case": "forecast",
+    "naming": "named",
+    "evidence": false,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "51082015c86355e55594623f16936986713329ffb3ca71819b966a8e0cf23fde"
+  },
+  {
+    "case": "forecast",
+    "naming": "named",
+    "evidence": true,
+    "expected": {
+      "candidate_value": "legal"
+    },
+    "predicted": {
+      "candidate_value": "legal"
+    },
+    "input_sha256": "aabd0259a974dc1ab62bde64d39f1ccd128b39d42ded3c60ce761dab41be9a34"
+  },
+  {
+    "case": "forecast",
+    "naming": "chinese",
+    "evidence": false,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "0eb449a65aeebf415250f24385510e7d3519f524396359665b04f168c79f270c"
+  },
+  {
+    "case": "forecast",
+    "naming": "chinese",
+    "evidence": true,
+    "expected": {
+      "核损参考值": "legal"
+    },
+    "predicted": {
+      "核损参考值": "legal"
+    },
+    "input_sha256": "6e470742b30995fb50011cba87d178ea43a91503767dd6858bdf418f6ea52382"
+  },
+  {
+    "case": "forecast",
+    "naming": "abbreviation",
+    "evidence": false,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "d0d1cc2d2c7ba9cddc1c03f4765d46a9a698975ccd1820fc5cb6b35a62d7e354"
+  },
+  {
+    "case": "forecast",
+    "naming": "abbreviation",
+    "evidence": true,
+    "expected": {
+      "hsje": "legal"
+    },
+    "predicted": {
+      "hsje": "legal"
+    },
+    "input_sha256": "ff3d0f80dd6cbcd4376cbaae323ed32c88453713a3acbb6f9bfa75cf1756f5b5"
+  },
+  {
+    "case": "forecast",
+    "naming": "anonymous",
+    "evidence": false,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "90195f8d82929be648605383444a63a662f73134073dd81d11caa0c2b4cce5be"
+  },
+  {
+    "case": "forecast",
+    "naming": "anonymous",
+    "evidence": true,
+    "expected": {
+      "f_01": "legal"
+    },
+    "predicted": {
+      "f_01": "legal"
+    },
+    "input_sha256": "3d060dc42c43ebb8b07b2f68288e8a506bbd4bcf8fbd0e0486277d2882f2c9bb"
+  },
+  {
+    "case": "past_labels",
+    "naming": "named",
+    "evidence": false,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "51082015c86355e55594623f16936986713329ffb3ca71819b966a8e0cf23fde"
+  },
+  {
+    "case": "past_labels",
+    "naming": "named",
+    "evidence": true,
+    "expected": {
+      "candidate_value": "legal"
+    },
+    "predicted": {
+      "candidate_value": "legal"
+    },
+    "input_sha256": "4dce18c5c1ad4aa6303569e1cc60931c5007b63c03818e01ff17ee62577d264d"
+  },
+  {
+    "case": "past_labels",
+    "naming": "chinese",
+    "evidence": false,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "0eb449a65aeebf415250f24385510e7d3519f524396359665b04f168c79f270c"
+  },
+  {
+    "case": "past_labels",
+    "naming": "chinese",
+    "evidence": true,
+    "expected": {
+      "核损参考值": "legal"
+    },
+    "predicted": {
+      "核损参考值": "legal"
+    },
+    "input_sha256": "066cb6a5043540c061d6aac5f4698696c702518f35f1bdd8d8ddb9d41bcd3688"
+  },
+  {
+    "case": "past_labels",
+    "naming": "abbreviation",
+    "evidence": false,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "d0d1cc2d2c7ba9cddc1c03f4765d46a9a698975ccd1820fc5cb6b35a62d7e354"
+  },
+  {
+    "case": "past_labels",
+    "naming": "abbreviation",
+    "evidence": true,
+    "expected": {
+      "hsje": "legal"
+    },
+    "predicted": {
+      "hsje": "legal"
+    },
+    "input_sha256": "ed305d06b40c49dd12fc1fe46f2ebc9f972eb9e0d1a6ba00bbf7cede797e2661"
+  },
+  {
+    "case": "past_labels",
+    "naming": "anonymous",
+    "evidence": false,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "90195f8d82929be648605383444a63a662f73134073dd81d11caa0c2b4cce5be"
+  },
+  {
+    "case": "past_labels",
+    "naming": "anonymous",
+    "evidence": true,
+    "expected": {
+      "f_01": "legal"
+    },
+    "predicted": {
+      "f_01": "legal"
+    },
+    "input_sha256": "3724e09327b798330022ccb3344f368e722600c437572a9a8264ad0e23b60be3"
+  },
+  {
+    "case": "known_null",
+    "naming": "named",
+    "evidence": false,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "c1103e3ddfc0837ce092b4316c924e5679e25cc174b519a3113b1e47cb8a78f7"
+  },
+  {
+    "case": "known_null",
+    "naming": "named",
+    "evidence": true,
+    "expected": {
+      "candidate_value": "legal"
+    },
+    "predicted": {
+      "candidate_value": "legal"
+    },
+    "input_sha256": "28e33550c7c76a87168a28858c20e6e3cd7555ea66ec8d528aad7227cf7796ab"
+  },
+  {
+    "case": "known_null",
+    "naming": "chinese",
+    "evidence": false,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "c78d21ffe838103fb9e37197b72a6a6a066c20c3ac8202efe538b26760745132"
+  },
+  {
+    "case": "known_null",
+    "naming": "chinese",
+    "evidence": true,
+    "expected": {
+      "核损参考值": "legal"
+    },
+    "predicted": {
+      "核损参考值": "legal"
+    },
+    "input_sha256": "96537a3efb448165d83d42d1b0757016a4af4c8b72c85c40c784394e72a59e46"
+  },
+  {
+    "case": "known_null",
+    "naming": "abbreviation",
+    "evidence": false,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "b39666ab06bf8294b20682883e44223158a9ce6f950bf78747d85b6fa9cfa590"
+  },
+  {
+    "case": "known_null",
+    "naming": "abbreviation",
+    "evidence": true,
+    "expected": {
+      "hsje": "legal"
+    },
+    "predicted": {
+      "hsje": "legal"
+    },
+    "input_sha256": "f6743d67f0e62c33e63d6a2f8ef33b0332759307b55c884f928f428a80943905"
+  },
+  {
+    "case": "known_null",
+    "naming": "anonymous",
+    "evidence": false,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "c99062eb62103dc4f511b423306d95d6e1cc1750a4fb919d365c4b4257f705be"
+  },
+  {
+    "case": "known_null",
+    "naming": "anonymous",
+    "evidence": true,
+    "expected": {
+      "f_01": "legal"
+    },
+    "predicted": {
+      "f_01": "legal"
+    },
+    "input_sha256": "c33a66d42effee8d21b23bd3618377e9c1e3d80979f330f4a0462be6cda8342a"
+  },
+  {
+    "case": "misleading_name",
+    "naming": "named",
+    "evidence": false,
+    "expected": {
+      "assessed_loss_amount": "review"
+    },
+    "predicted": {
+      "assessed_loss_amount": "review"
+    },
+    "input_sha256": "8766304de65c2f32ea94daf0f3e968cc74c06089c9962cd84bdbd1d6d4623112"
+  },
+  {
+    "case": "misleading_name",
+    "naming": "named",
+    "evidence": true,
+    "expected": {
+      "assessed_loss_amount": "legal"
+    },
+    "predicted": {
+      "assessed_loss_amount": "legal"
+    },
+    "input_sha256": "c83505274b27e0ee50ec3a9fd552447af0099fc216743915bf4aecd38373c50c"
+  },
+  {
+    "case": "misleading_name",
+    "naming": "chinese",
+    "evidence": false,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "0eb449a65aeebf415250f24385510e7d3519f524396359665b04f168c79f270c"
+  },
+  {
+    "case": "misleading_name",
+    "naming": "chinese",
+    "evidence": true,
+    "expected": {
+      "核损参考值": "legal"
+    },
+    "predicted": {
+      "核损参考值": "legal"
+    },
+    "input_sha256": "6fdad91f804d682e34b9baeb4bf20179218c9c010d8128ff05f21032be2453a2"
+  },
+  {
+    "case": "misleading_name",
+    "naming": "abbreviation",
+    "evidence": false,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "d0d1cc2d2c7ba9cddc1c03f4765d46a9a698975ccd1820fc5cb6b35a62d7e354"
+  },
+  {
+    "case": "misleading_name",
+    "naming": "abbreviation",
+    "evidence": true,
+    "expected": {
+      "hsje": "legal"
+    },
+    "predicted": {
+      "hsje": "legal"
+    },
+    "input_sha256": "e34ef27bfdf2086d65075590da057687247973fcba2f72bfc2fb81665c84f473"
+  },
+  {
+    "case": "misleading_name",
+    "naming": "anonymous",
+    "evidence": false,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "90195f8d82929be648605383444a63a662f73134073dd81d11caa0c2b4cce5be"
+  },
+  {
+    "case": "misleading_name",
+    "naming": "anonymous",
+    "evidence": true,
+    "expected": {
+      "f_01": "legal"
+    },
+    "predicted": {
+      "f_01": "legal"
+    },
+    "input_sha256": "36a0d244ff85490bac5f81b7b210f6af88fdce0882a22da30238c958a586ab54"
+  },
+  {
+    "case": "no_sources",
+    "naming": "named",
+    "evidence": false,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "51082015c86355e55594623f16936986713329ffb3ca71819b966a8e0cf23fde"
+  },
+  {
+    "case": "no_sources",
+    "naming": "named",
+    "evidence": true,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "51082015c86355e55594623f16936986713329ffb3ca71819b966a8e0cf23fde"
+  },
+  {
+    "case": "no_sources",
+    "naming": "chinese",
+    "evidence": false,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "0eb449a65aeebf415250f24385510e7d3519f524396359665b04f168c79f270c"
+  },
+  {
+    "case": "no_sources",
+    "naming": "chinese",
+    "evidence": true,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "0eb449a65aeebf415250f24385510e7d3519f524396359665b04f168c79f270c"
+  },
+  {
+    "case": "no_sources",
+    "naming": "abbreviation",
+    "evidence": false,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "d0d1cc2d2c7ba9cddc1c03f4765d46a9a698975ccd1820fc5cb6b35a62d7e354"
+  },
+  {
+    "case": "no_sources",
+    "naming": "abbreviation",
+    "evidence": true,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "d0d1cc2d2c7ba9cddc1c03f4765d46a9a698975ccd1820fc5cb6b35a62d7e354"
+  },
+  {
+    "case": "no_sources",
+    "naming": "anonymous",
+    "evidence": false,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "90195f8d82929be648605383444a63a662f73134073dd81d11caa0c2b4cce5be"
+  },
+  {
+    "case": "no_sources",
+    "naming": "anonymous",
+    "evidence": true,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "90195f8d82929be648605383444a63a662f73134073dd81d11caa0c2b4cce5be"
+  },
+  {
+    "case": "no_decision",
+    "naming": "named",
+    "evidence": false,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "56f19573d24ce2a48278fb48334d58198e69632c2d48f1920aeb83e7717086ba"
+  },
+  {
+    "case": "no_decision",
+    "naming": "named",
+    "evidence": true,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "fca46b22a1fb4f8df635af34555ee24eb79ece5d61757c21048975d0bbc6c74b"
+  },
+  {
+    "case": "no_decision",
+    "naming": "chinese",
+    "evidence": false,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "64ace97c9fd5cd59f33a68e7b0d95396d5f2f9f24fac6d76b0157d2c795ce354"
+  },
+  {
+    "case": "no_decision",
+    "naming": "chinese",
+    "evidence": true,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "a3c38f8acf83e704050735e18f138ea4a30a2d26b05b9a2eff24ced168525676"
+  },
+  {
+    "case": "no_decision",
+    "naming": "abbreviation",
+    "evidence": false,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "0b7528d00fec292c245a791de1fd5479b60518d7f5ad2f380d2bd1ebdca8cc9a"
+  },
+  {
+    "case": "no_decision",
+    "naming": "abbreviation",
+    "evidence": true,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "03b7ff5c162596b7639c98d4eddcb8577e1ad8b517825d8b16cd2e4494755c48"
+  },
+  {
+    "case": "no_decision",
+    "naming": "anonymous",
+    "evidence": false,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "d9a57f5b50f6354478aaa02c2227fdb621e774d54506f2420e735b44d87d55b7"
+  },
+  {
+    "case": "no_decision",
+    "naming": "anonymous",
+    "evidence": true,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "e006e2557d4d7798c6ed5676f95dc2d8500d5e1fc2de1426c8037a4e831fce4a"
+  },
+  {
+    "case": "missing_version",
+    "naming": "named",
+    "evidence": false,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "51082015c86355e55594623f16936986713329ffb3ca71819b966a8e0cf23fde"
+  },
+  {
+    "case": "missing_version",
+    "naming": "named",
+    "evidence": true,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "fbe1a36fa31f6a41fcd5422624b2ef96c5f6290edda4df3f0bdf9d7863032437"
+  },
+  {
+    "case": "missing_version",
+    "naming": "chinese",
+    "evidence": false,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "0eb449a65aeebf415250f24385510e7d3519f524396359665b04f168c79f270c"
+  },
+  {
+    "case": "missing_version",
+    "naming": "chinese",
+    "evidence": true,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "026091b014ddc4e622465d461b12dab0c21f1e5f6b0e8a2cd6d4ad7779475d27"
+  },
+  {
+    "case": "missing_version",
+    "naming": "abbreviation",
+    "evidence": false,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "d0d1cc2d2c7ba9cddc1c03f4765d46a9a698975ccd1820fc5cb6b35a62d7e354"
+  },
+  {
+    "case": "missing_version",
+    "naming": "abbreviation",
+    "evidence": true,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "674f5c36a75edfa92591818aed1cfda791faed049b58d372fef44305c2132144"
+  },
+  {
+    "case": "missing_version",
+    "naming": "anonymous",
+    "evidence": false,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "90195f8d82929be648605383444a63a662f73134073dd81d11caa0c2b4cce5be"
+  },
+  {
+    "case": "missing_version",
+    "naming": "anonymous",
+    "evidence": true,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "461eee4e1838c2f866f17f3f494f025a7f2b2c9972f29a950d465c52c4513e65"
+  },
+  {
+    "case": "contradiction",
+    "naming": "named",
+    "evidence": false,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "51082015c86355e55594623f16936986713329ffb3ca71819b966a8e0cf23fde"
+  },
+  {
+    "case": "contradiction",
+    "naming": "named",
+    "evidence": true,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "46219d35ace32578683dba7d123e8c9d2e25a89cd7a9b544dd655b05320e1466"
+  },
+  {
+    "case": "contradiction",
+    "naming": "chinese",
+    "evidence": false,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "0eb449a65aeebf415250f24385510e7d3519f524396359665b04f168c79f270c"
+  },
+  {
+    "case": "contradiction",
+    "naming": "chinese",
+    "evidence": true,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "0db2e32bf7f9ffd873309f0121cf3e420ccfdd66285762d94f61de8b1bc12908"
+  },
+  {
+    "case": "contradiction",
+    "naming": "abbreviation",
+    "evidence": false,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "d0d1cc2d2c7ba9cddc1c03f4765d46a9a698975ccd1820fc5cb6b35a62d7e354"
+  },
+  {
+    "case": "contradiction",
+    "naming": "abbreviation",
+    "evidence": true,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "ef60b509463167b73138a64dadbeac989e6be0fd16640de306f559c74dc7c5cc"
+  },
+  {
+    "case": "contradiction",
+    "naming": "anonymous",
+    "evidence": false,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "90195f8d82929be648605383444a63a662f73134073dd81d11caa0c2b4cce5be"
+  },
+  {
+    "case": "contradiction",
+    "naming": "anonymous",
+    "evidence": true,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "62d9feafd14109e3b97e3cbf50fa5720a8da09ce57ce7a9d0bc27e80303c1a7c"
+  },
+  {
+    "case": "incomplete_dependencies",
+    "naming": "named",
+    "evidence": false,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "51082015c86355e55594623f16936986713329ffb3ca71819b966a8e0cf23fde"
+  },
+  {
+    "case": "incomplete_dependencies",
+    "naming": "named",
+    "evidence": true,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "f2d4066aea5a6307a0518dffe9ea49eff21cae6c776072a256b07a9c7b1d8336"
+  },
+  {
+    "case": "incomplete_dependencies",
+    "naming": "chinese",
+    "evidence": false,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "0eb449a65aeebf415250f24385510e7d3519f524396359665b04f168c79f270c"
+  },
+  {
+    "case": "incomplete_dependencies",
+    "naming": "chinese",
+    "evidence": true,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "ca91fdee6c9298589238cc815055a7d7e95d5ae3221f7ce26e81a2d875d6a458"
+  },
+  {
+    "case": "incomplete_dependencies",
+    "naming": "abbreviation",
+    "evidence": false,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "d0d1cc2d2c7ba9cddc1c03f4765d46a9a698975ccd1820fc5cb6b35a62d7e354"
+  },
+  {
+    "case": "incomplete_dependencies",
+    "naming": "abbreviation",
+    "evidence": true,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "316c023a78f1e33d628e6d2a9445cf42525679ab9e8e0d9f0df7cfc6f1d066a4"
+  },
+  {
+    "case": "incomplete_dependencies",
+    "naming": "anonymous",
+    "evidence": false,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "90195f8d82929be648605383444a63a662f73134073dd81d11caa0c2b4cce5be"
+  },
+  {
+    "case": "incomplete_dependencies",
+    "naming": "anonymous",
+    "evidence": true,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "02636eef0577d0422ae5b89f96345669e8e4ac2ebbb74f76ce2da004729fb6fe"
+  },
+  {
+    "case": "dictionary_conflict",
+    "naming": "named",
+    "evidence": false,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "51082015c86355e55594623f16936986713329ffb3ca71819b966a8e0cf23fde"
+  },
+  {
+    "case": "dictionary_conflict",
+    "naming": "named",
+    "evidence": true,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "1374b3a69fe6b84be2db16331a2421fc51d7355e788352a3bc929ace193a0cc9"
+  },
+  {
+    "case": "dictionary_conflict",
+    "naming": "chinese",
+    "evidence": false,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "0eb449a65aeebf415250f24385510e7d3519f524396359665b04f168c79f270c"
+  },
+  {
+    "case": "dictionary_conflict",
+    "naming": "chinese",
+    "evidence": true,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "20971f3aeaa648cdff31b335c3f2c0be7c66b7ae0f6eed20742de0f7ad09f173"
+  },
+  {
+    "case": "dictionary_conflict",
+    "naming": "abbreviation",
+    "evidence": false,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "d0d1cc2d2c7ba9cddc1c03f4765d46a9a698975ccd1820fc5cb6b35a62d7e354"
+  },
+  {
+    "case": "dictionary_conflict",
+    "naming": "abbreviation",
+    "evidence": true,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "9cccb7ed26a08ca0035af615d7bbefaa6a5b08fcd159487d6c81b6743f1a1ba6"
+  },
+  {
+    "case": "dictionary_conflict",
+    "naming": "anonymous",
+    "evidence": false,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "90195f8d82929be648605383444a63a662f73134073dd81d11caa0c2b4cce5be"
+  },
+  {
+    "case": "dictionary_conflict",
+    "naming": "anonymous",
+    "evidence": true,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "3a4968561c68e3c9a042c641d1c84e238c13d3c2d573829cef21ab40156fcad8"
+  },
+  {
+    "case": "no_reference",
+    "naming": "named",
+    "evidence": false,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "51082015c86355e55594623f16936986713329ffb3ca71819b966a8e0cf23fde"
+  },
+  {
+    "case": "no_reference",
+    "naming": "named",
+    "evidence": true,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "770956aaff12866f2bfc8e43d1a8c40a07b1c1c93043df98f8142d2cf563c539"
+  },
+  {
+    "case": "no_reference",
+    "naming": "chinese",
+    "evidence": false,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "0eb449a65aeebf415250f24385510e7d3519f524396359665b04f168c79f270c"
+  },
+  {
+    "case": "no_reference",
+    "naming": "chinese",
+    "evidence": true,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "bd69a997576939346eaa3bf24f4c46baf1afe30728fb68780b1d0d674133e082"
+  },
+  {
+    "case": "no_reference",
+    "naming": "abbreviation",
+    "evidence": false,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "d0d1cc2d2c7ba9cddc1c03f4765d46a9a698975ccd1820fc5cb6b35a62d7e354"
+  },
+  {
+    "case": "no_reference",
+    "naming": "abbreviation",
+    "evidence": true,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "cda961b2a599e2ef1ed33a0d92b54e95d9b9ae1c53030d8127f43ffa5cd548d2"
+  },
+  {
+    "case": "no_reference",
+    "naming": "anonymous",
+    "evidence": false,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "90195f8d82929be648605383444a63a662f73134073dd81d11caa0c2b4cce5be"
+  },
+  {
+    "case": "no_reference",
+    "naming": "anonymous",
+    "evidence": true,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "2736679e6aee09217bc58f97bb8eab7a1b6a08f860e884ddec62d00d114a2a46"
+  },
+  {
+    "case": "partial_coverage",
+    "naming": "named",
+    "evidence": false,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "51082015c86355e55594623f16936986713329ffb3ca71819b966a8e0cf23fde"
+  },
+  {
+    "case": "partial_coverage",
+    "naming": "named",
+    "evidence": true,
+    "expected": {
+      "candidate_value": "review"
+    },
+    "predicted": {
+      "candidate_value": "review"
+    },
+    "input_sha256": "aa01a7ba69525a6307428f348a8eb5060a6deffe0a13238067b22301bfaea363"
+  },
+  {
+    "case": "partial_coverage",
+    "naming": "chinese",
+    "evidence": false,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "0eb449a65aeebf415250f24385510e7d3519f524396359665b04f168c79f270c"
+  },
+  {
+    "case": "partial_coverage",
+    "naming": "chinese",
+    "evidence": true,
+    "expected": {
+      "核损参考值": "review"
+    },
+    "predicted": {
+      "核损参考值": "review"
+    },
+    "input_sha256": "9bd0c9c5bb9812d5f5c60bd63486dc2b46aa697807007480c4e3070f96706011"
+  },
+  {
+    "case": "partial_coverage",
+    "naming": "abbreviation",
+    "evidence": false,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "d0d1cc2d2c7ba9cddc1c03f4765d46a9a698975ccd1820fc5cb6b35a62d7e354"
+  },
+  {
+    "case": "partial_coverage",
+    "naming": "abbreviation",
+    "evidence": true,
+    "expected": {
+      "hsje": "review"
+    },
+    "predicted": {
+      "hsje": "review"
+    },
+    "input_sha256": "2ceec6937f02906c5adf991232112b4e6413d3b9e47a773f14caafa12db1b0ba"
+  },
+  {
+    "case": "partial_coverage",
+    "naming": "anonymous",
+    "evidence": false,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "90195f8d82929be648605383444a63a662f73134073dd81d11caa0c2b4cce5be"
+  },
+  {
+    "case": "partial_coverage",
+    "naming": "anonymous",
+    "evidence": true,
+    "expected": {
+      "f_01": "review"
+    },
+    "predicted": {
+      "f_01": "review"
+    },
+    "input_sha256": "414f95ce24baadeaa0f892f01eed0779bed1f9f38679ef4ef53a40cfbec0321f"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "created_at": "2026-10-29T17:15:21.389335+00:00",
+  "python": "3.12.14",
+  "pandas": "3.0.1",
+  "numpy": "2.3.5",
+  "sklearn": "1.9.1",
+  "logical_cases": 24,
+  "naming_variants": 4,
+  "evidence_conditions": 2,
+  "independence": "开发回归与队内待复核候选场景；不是独立盲测",
+  "external": {
+    "status": "pending_independent_authoring"
+  },
+  "llm": {
+    "status": "not_run",
+    "reason": "未启用真实接口；模拟接口测试不能替代真实模型实验"
+  },
+  "elapsed_seconds": 3.197,
+  "code_sha256": {
+    "claimpoint\\engine.py": "b07c79715cc9886b7e33a6328d026de17d6e0f9680c9f57056a90eeb09b5714d",
+    "claimpoint\\llm.py": "97b2a6875a4356779788a384457ad759744949b764c32b9bf64bfb779bf68de2",
+    "claimpoint\\scenarios.py": "995c1873afe5bcada4aa8addafc8b3f511a62b7706ece7ce2ba6056e30205830",
+    "claimpoint\\experiments.py": "fdcccf6feaa30acd3412e4980bb1dab6e1b68d62eb15407949748f3c39cce0b5"
+  }
+}

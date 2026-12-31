@@ -1,0 +1,14 @@
+{
+  "source": "browser_ui_and_http_tests",
+  "local_url": "http://127.0.0.1:8765/",
+  "checks": {
+    "login": true,
+    "anonymous_v1_review": true,
+    "supplement_to_v2_legal": true,
+    "v1_preserved_after_v2": true,
+    "two_user_http_isolation": true
+  },
+  "actual_llm_connected": false,
+  "public_url_created": false,
+  "docker_build_tested": false
+}
